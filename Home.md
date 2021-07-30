@@ -2,23 +2,23 @@ Welcome to the python_code wiki!
 
 ***
 
-* argparse
+* argparse<br><br>
     自作引数の設定をするライブラリ
-* callback
+* callback<br><br>
 　　呼び出した関数の中で使用される関数
-* class
+* class<br><br>
 　　クラスの使い方の練習
-* decorator
+* decorator<br><br>
 　　デコレータ
-* logging
+* logging<br><br>
 　　ログのライブラリ
-* opencv
+* opencv<br><br>
 　　画像認識のライブラリ
-* packageTest
+* packageTest<br><br>
 　　パッケージの練習
-* tkinter
+* tkinter<br><br>
 　　基本的なGUIライブラリ
-* urllib
+* urllib<br><br>
 　　URLを扱うライブラリ
 
 
