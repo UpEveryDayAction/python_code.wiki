@@ -3,7 +3,7 @@ Welcome to the python_code wiki!
 ***
 
 * argparse<br>
-    自作引数の設定をするライブラリ
+　　自作引数の設定をするライブラリ
 * callback<br>
 　　呼び出した関数の中で使用される関数
 * class<br>
